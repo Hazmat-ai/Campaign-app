@@ -2,6 +2,14 @@
 
 A private campaign planning workspace. Write a brief, generate a structured marketing plan, review the assumptions, and keep your decisions alongside the strategy.
 
+## Demo
+
+![Campaign workspace walkthrough](docs/assets/campaign-demo.gif)
+
+[Watch or download the full video](docs/assets/campaign-demo.mp4).
+
+The walkthrough shows creating a brief, reviewing strategy, adding review notes, and saving a campaign. Generation uses a sample response; no live Gemini call is shown.
+
 ## Run locally
 
 Requires Node.js 24.13 or newer within the Node 24 release line.
