@@ -1,0 +1,40 @@
+{
+  "name": "campaign-app",
+  "version": "1.0.0",
+  "description": "A secure, self-hosted campaign planning workspace",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node --watch --env-file-if-exists=.env server/index.js",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "playwright test",
+    "user:create": "node --env-file-if-exists=.env scripts/create-user.js",
+    "backup": "node --env-file-if-exists=.env scripts/backup.js",
+    "check": "node --check server/app.js && node --check public/app.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "api:generate": "node scripts/generate-api.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hazmat-ai/Campaign-app.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Hazmat-ai/Campaign-app/issues"
+  },
+  "homepage": "https://github.com/Hazmat-ai/Campaign-app#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.2",
+    "helmet": "^8.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "prettier": "^3.9.10"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24.13.0 <25"
+  }
+}

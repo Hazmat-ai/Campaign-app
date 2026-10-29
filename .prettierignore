@@ -1,0 +1,6 @@
+package-lock.json
+spec/openapi.json
+node_modules
+test-results
+playwright-report
+data
